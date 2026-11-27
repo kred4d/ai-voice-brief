@@ -1,39 +1,35 @@
 {
-  "publishedAt": "2026-11-26T07:52:43-07:00",
+  "publishedAt": "2026-11-27T07:52:41-07:00",
   "title": "AI Voice & TTS News Briefing",
-  "summary": "Covers Wed Nov 25, 7:52 AM to Thu Nov 26, 7:52 AM MT. A quiet Thanksgiving-eve window with one meaningful development: DeepL launched Aure v2, a single-model speech-to-speech translation system that it says halves translation delay in DeepL Voice while improving accuracy, in six languages including Japanese and Korean. Minor items: reports that ElevenLabs is seeking funding at a $33 billion valuation, a free DeepL Voice program for disaster response in Japan, and Slator's analysis of why GTA VI shipped with English-only voices.",
-  "coverageWindow": "Wednesday, November 25, 2026, 7:52 AM MT to Thursday, November 26, 2026, 7:52 AM MT",
+  "summary": "Covers Thu Nov 26, 7:52 AM to Fri Nov 27, 7:52 AM MT, a quiet US holiday window with no new development found inside it. A catch-up check found two developments missed by the previous run: Alibaba expanded its Qwen-Audio-3.1 speech models to 65 text-to-speech languages, 59 recognition languages and 53 realtime languages at unchanged prices, and AWS put its Transcribe Turbo speech-to-text model into preview with lower error rates in nine non-English languages. Minor item: DeepSeek's new standalone speech APIs.",
+  "coverageWindow": "Thursday, November 26, 2026, 7:52 AM MT to Friday, November 27, 2026, 7:52 AM MT, plus a catch-up check of November 13-26",
   "highlights": [
-    "DeepL Aure v2 (MEDIUM): live speech translation now runs speech-to-speech in one model, with DeepL reporting half the delay of its November 11 model and better accuracy than six competitors in its own tests; six languages, automatic in DeepL Voice and its API."
+    "Qwen-Audio-3.1 language expansion (MEDIUM, missed earlier): text-to-speech now in 65 languages with cross-lingual voice transfer and voice cloning, at low unchanged prices; no quality data for the new languages and cloud-only through Alibaba.",
+    "Amazon Transcribe Turbo (LOW, missed earlier): AWS reports 6-16% fewer transcription errors in nine non-English languages in a one-region preview, with wider availability planned for December."
   ],
   "teamRecommendations": [
-    "If we use or are considering live speech translation for meetings, trainings or events, test Aure v2 on our own recordings in the supported pairs, with language reviewers scoring accuracy, lag and voice quality, before relying on DeepL's figures.",
-    "Use DeepL's enterprise data terms (no training on customer audio, meeting data deleted after calls) as a checklist item when reviewing any live-translation or voice vendor contract."
+    "If we need synthetic voices in languages our current vendors cover poorly, consider a native-speaker test of Qwen-Audio-3.1 text-to-speech on non-confidential text, but only after reviewing Alibaba Cloud's data residency, privacy and voice-cloning consent terms.",
+    "If any of our transcription runs on AWS, compare Turbo preview output with current output on a sample of Spanish, Portuguese, French, Japanese or Korean recordings, measuring correction time rather than relying on AWS's figures."
   ],
   "minorItems": [
-    "ElevenLabs funding talks (Nov 25): Bloomberg, cited by PYMNTS and SiliconANGLE, reports ElevenLabs is targeting a $33 billion valuation in a round expected in the first quarter of 2027, with annual recurring revenue said to have reached $700 million, up from $600 million in September. ElevenLabs declined to comment; unconfirmed. Relevant mainly as a signal of the vendor's financial strength and likely further acquisitions.",
-    "DeepL disaster-response program in Japan (announced Nov 25, starts Nov 26): with Macnica, DeepL offers DeepL Voice for In-Person Conversations free to municipalities and support groups for conversations with people affected by disasters.",
-    "Slator analysis of GTA VI (Nov 25): expert commentary on why the game, launched Nov 19, shipped with English-only voice acting, the same voice and text approach as GTA V. Analysis, not a new development."
+    "DeepSeek speech APIs (Nov 13, possibly missed earlier): DeepSeek added standalone text-to-speech and speech-to-text services. Text-to-speech covers only 10 languages (German is not among them), at $0.45 per 10,000 characters. Limited relevance for localization at this stage."
   ],
   "watchItems": [
     "Equity (UK actors' union) ballot closes at noon UK time on November 30.",
     "HeyGen Voice Turbo free API access ends November 30.",
     "EU AI Act Article 50: the grace period for marking AI-generated audio ends December 2.",
+    "Amazon Transcribe Turbo availability in more AWS regions, planned for later in December.",
+    "Whether Alibaba publishes the list of new Qwen-Audio-3.1 languages and dialects, with quality figures.",
+    "Whether DeepL extends Aure v2 to more languages, as it says it will.",
     "German voice actor Matti Klemm's planned lawsuit against Netflix.",
-    "Whether DeepL extends Aure v2 to more languages, as it says it will."
+    "Terms of ElevenLabs' reported funding round."
   ],
   "excludedItems": [
-    "Previously reported: Spotify Spanish AI narration (Slator's Nov 25 article), Eleven v4 100,000-character limit, Amazon Polly voice cloning, GPT-Live-1.1, SAG-AFTRA animation deal, Deepgram language additions.",
-    "Older announcements resurfacing: Japan Actors Union AI voice guidelines (announced in October; English-language report Nov 26).",
-    "Not localization news: Lovable app builder adding four ElevenLabs models (Nov 25), ElevenLabs government voice-agent blog post (Nov 25), Canada's GCtranslate review dispute (text translation), VistatecVerifier in Phrase Orchestrator (text quality checks).",
-    "Not new developments: AI voice and dubbing rankings, buyer guides and how-to guides published Nov 25-26.",
-    "No new announcements found in the window from: OpenAI, Google, Microsoft, Amazon, NVIDIA, Meta, Apple, Adobe, Phrase (voice), CaptionHub, Centific, Ollang, DeepDub, Dubformer, HeyGen, Rask AI, Respeecher, Papercup, Speechmatics or 3Play Media."
+    "Previously reported, no material new information: ElevenLabs' reported $33 billion funding talks (more coverage Nov 27, still unconfirmed); DeepL Aure v2 (follow-up coverage adds product-page details: the spoken language must be selected manually, and half of translated words are heard within 3.3 seconds); Qwen-Audio-3.1-Live (Nov 23); Amazon Polly voice cloning; SAG-AFTRA animation deal; Japan Actors Union AI voice guidelines.",
+    "Not new developments: AI voice, dubbing and voice-cloning rankings, buyer guides and reviews published Nov 26-27, including a Google Chirp 3 HD Japanese voice review.",
+    "No new announcements found in the window from: OpenAI, Google, Microsoft, Amazon, NVIDIA, Meta, Apple, Adobe, ElevenLabs (product), DeepL, Phrase, CaptionHub, Centific, Ollang, DeepDub, Dubformer, HeyGen, Rask AI, Respeecher, Papercup, Speechmatics or 3Play Media."
   ],
   "upcomingDeadlines": [
-    {
-      "date": "2026-11-26",
-      "event": "ElevenLabs voice-agent API server-side timeouts begin"
-    },
     {
       "date": "2026-11-30",
       "event": "Equity ballot on the Pact AI protections deal closes (noon UK time); HeyGen Voice Turbo free API access ends"
@@ -83,19 +79,31 @@
       "event": "ElevenLabs eleven_text_to_sound_v2 removed"
     }
   ],
-  "researchCheckpoint": "2026-11-26T07:52:43-07:00",
+  "researchCheckpoint": "2026-11-27T07:52:41-07:00",
   "articles": [
     {
-      "title": "DeepL launches Aure v2, a direct speech-to-speech model that halves delay in live voice translation",
-      "url": "https://www.deepl.com/en/press-release/aure-v2",
-      "source": "DeepL press release",
+      "title": "Alibaba expands Qwen-Audio-3.1 text-to-speech to 65 languages and adds cross-lingual voice transfer coverage across its speech models (missed earlier)",
+      "url": "https://www.qwencloud.com/models/qwen-audio-3.1-tts-flash",
+      "source": "Qwen Cloud model page; Qwen team announcement on X",
       "publishedAt": "2026-11-26",
-      "summary": "On November 26, at its first Unmute summit in Tokyo, DeepL launched Aure v2, the new model behind DeepL Voice, its real-time speech translation product. Rather than chaining transcription, translation and synthesis, Aure v2 translates speech to speech in one model, trained with reinforcement learning to judge when it has heard enough to start translating. DeepL says median translation delay is half that of Aure, released November 11, and that Aure v2 beat six competing systems on quality in its own tests, with 32% fewer English-Japanese errors than Google's Gemini 3.5 Live Translate. It supports English, German, French, Spanish, Japanese and Korean, and switches on automatically in DeepL Voice for meetings, in-person conversations and the DeepL API for Voice. Why it matters: Deciding when to start speaking is a central challenge in live interpretation in languages such as German and Japanese, where key meaning comes at the end of the sentence, so a model trained specifically on that trade-off is directly relevant to multilingual meetings, trainings and events. Because DeepL Voice speaks the translation in a voice that follows the speaker's own tone, faster, more accurate timing moves it closer to practical voice-preserving simultaneous interpretation. DeepL's enterprise terms, with no training on customer audio and meeting data deleted when calls end, are a useful benchmark for data-handling clauses with any live-translation vendor.",
-      "company": "DeepL",
+      "summary": "On November 26 (03:48 UTC, the evening of November 25 in Mountain Time), Alibaba's Qwen team announced a language expansion for the production Flash versions of its Qwen-Audio-3.1 speech models, first released in September. Text-to-speech now covers 65 languages and 6 Chinese dialects, speech recognition 59 languages and 8 Chinese dialects (up from 30 languages), and the full-duplex realtime voice model 53 languages and 6 dialects. The text-to-speech model offers emotion, pace and persona control through instructions or tags, cross-lingual voice transfer, and voice cloning that Alibaba says holds up better in noisy recordings. Prices are unchanged, and the models are cloud services only, with no downloadable weights. Why it matters: Sixty-five text-to-speech languages puts Qwen among the broadest commercial voice catalogs, and cross-lingual voice transfer means one voice can, in principle, carry across many target languages for narration or draft dubbing. Low list pricing (TTS-Flash at $0.23 per million input tokens and $1.87 per million output tokens) makes it a candidate for high-volume draft audio. Native-speaker reviewers would need to check every newly added language, because no quality data was published for any of them.",
+      "company": "Alibaba (Qwen)",
       "impact": "MEDIUM",
-      "whatHappened": "On November 26, at its first Unmute summit in Tokyo, DeepL launched Aure v2, the new model behind DeepL Voice, its real-time speech translation product. Rather than chaining transcription, translation and synthesis, Aure v2 translates speech to speech in one model, trained with reinforcement learning to judge when it has heard enough to start translating. DeepL says median translation delay is half that of Aure, released November 11, and that Aure v2 beat six competing systems on quality in its own tests, with 32% fewer English-Japanese errors than Google's Gemini 3.5 Live Translate. It supports English, German, French, Spanish, Japanese and Korean, and switches on automatically in DeepL Voice for meetings, in-person conversations and the DeepL API for Voice.",
-      "whyItMatters": "Deciding when to start speaking is a central challenge in live interpretation in languages such as German and Japanese, where key meaning comes at the end of the sentence, so a model trained specifically on that trade-off is directly relevant to multilingual meetings, trainings and events. Because DeepL Voice speaks the translation in a voice that follows the speaker's own tone, faster, more accurate timing moves it closer to practical voice-preserving simultaneous interpretation. DeepL's enterprise terms, with no training on customer audio and meeting data deleted when calls end, are a useful benchmark for data-handling clauses with any live-translation vendor.",
-      "assessment": "All quality and speed figures come from DeepL's own November study of one-minute recordings across 10 language pairs, tested through public APIs; DeepL itself says results may differ in real conversations. Aure v2 covers six languages, fewer than the eight Aure supported at launch, so check which model serves other language pairs. It is built for meetings and conversations, not recorded media, and the announcement mentions no glossary or pronunciation controls. Aure (November 11) predates this run; I could not confirm whether an earlier briefing covered it, so only the v2 changes are reported here."
+      "whatHappened": "On November 26 (03:48 UTC, the evening of November 25 in Mountain Time), Alibaba's Qwen team announced a language expansion for the production Flash versions of its Qwen-Audio-3.1 speech models, first released in September. Text-to-speech now covers 65 languages and 6 Chinese dialects, speech recognition 59 languages and 8 Chinese dialects (up from 30 languages), and the full-duplex realtime voice model 53 languages and 6 dialects. The text-to-speech model offers emotion, pace and persona control through instructions or tags, cross-lingual voice transfer, and voice cloning that Alibaba says holds up better in noisy recordings. Prices are unchanged, and the models are cloud services only, with no downloadable weights.",
+      "whyItMatters": "Sixty-five text-to-speech languages puts Qwen among the broadest commercial voice catalogs, and cross-lingual voice transfer means one voice can, in principle, carry across many target languages for narration or draft dubbing. Low list pricing (TTS-Flash at $0.23 per million input tokens and $1.87 per million output tokens) makes it a candidate for high-volume draft audio. Native-speaker reviewers would need to check every newly added language, because no quality data was published for any of them.",
+      "assessment": "Only coverage counts were published: no list of the newly added languages, no accuracy or naturalness figures and no updated technical report. The published Chinese dialect count for recognition fell from 16 at launch to 8 without explanation, which may be a change in how dialects are counted. The service runs only through Alibaba's cloud, so data residency, privacy terms and voice-cloning consent controls need review before any use with our content. The announcement came before the previous checkpoint and was missed by yesterday's run; details come from secondary reports of the Qwen team's post, which I could not open directly."
+    },
+    {
+      "title": "Amazon Transcribe Turbo enters preview with fewer errors in nine non-English languages (missed earlier)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/",
+      "source": "AWS What's New; AWS Builder Center",
+      "publishedAt": "2026-11-25",
+      "summary": "On November 25, AWS put Amazon Transcribe Turbo, a new speech-to-text model, into public preview in the US East (Ohio) region. AWS reports about 14% fewer word errors for live (streaming) English transcription and about 11% fewer for Portuguese, French, Italian, German and Spanish. A batch preview for recorded audio covers Portuguese, French, Italian, German, Spanish, Chinese, Japanese, Korean and Arabic, with about 16% fewer word errors, and about 6% fewer character errors for Chinese, Japanese and Korean. Turbo also adds semantic turn-taking, which judges when a speaker has finished, and recognition hints that can be supplied at runtime. AWS plans general availability in more regions later in December. Why it matters: Transcription is the first step of most subtitling and dubbing pipelines, so fewer errors in Spanish, Portuguese, French, German, Italian, Japanese, Korean, Chinese and Arabic can cut correction time before translation and script adaptation. Runtime hints could help with names and specialist terms that recur across a series. Teams already transcribing on AWS can test it on existing jobs with little integration work.",
+      "company": "Amazon Web Services",
+      "impact": "LOW",
+      "whatHappened": "On November 25, AWS put Amazon Transcribe Turbo, a new speech-to-text model, into public preview in the US East (Ohio) region. AWS reports about 14% fewer word errors for live (streaming) English transcription and about 11% fewer for Portuguese, French, Italian, German and Spanish. A batch preview for recorded audio covers Portuguese, French, Italian, German, Spanish, Chinese, Japanese, Korean and Arabic, with about 16% fewer word errors, and about 6% fewer character errors for Chinese, Japanese and Korean. Turbo also adds semantic turn-taking, which judges when a speaker has finished, and recognition hints that can be supplied at runtime. AWS plans general availability in more regions later in December.",
+      "whyItMatters": "Transcription is the first step of most subtitling and dubbing pipelines, so fewer errors in Spanish, Portuguese, French, German, Italian, Japanese, Korean, Chinese and Arabic can cut correction time before translation and script adaptation. Runtime hints could help with names and specialist terms that recur across a series. Teams already transcribing on AWS can test it on existing jobs with little integration work.",
+      "assessment": "All accuracy figures are AWS's own comparisons with its previous model, not with other vendors, and are not broken down by content type. The turn-taking features suggest a focus on voice agents and contact-center audio, so results on produced media with music, effects or overlapping speakers may differ. It is a single-region preview until the December expansion. Posted November 25 and not covered by earlier briefings, it is included now as missed."
     }
   ]
 }

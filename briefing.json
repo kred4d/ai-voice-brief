@@ -1,43 +1,37 @@
 {
-  "publishedAt": "2026-12-07T07:52:35-07:00",
+  "publishedAt": "2026-12-08T07:52:54-07:00",
   "title": "AI Voice & TTS News Briefing",
-  "summary": "Three developments since Friday's briefing, none high impact. YouTube began automatically detecting AI imitations of opted-in artists' singing voices, the first platform-scale tool of its kind. Two items missed last week are also included: Microsoft's MAI-Transcribe-2.5 speech-to-text model (65 languages, 10,000-term keyword lists, $0.10 per audio hour) and Boson AI's Higgs TTS 3.1 (197 languages, voice cloning, pronunciation dictionary). The weekend itself was quiet.",
-  "coverageWindow": "Friday, December 4, 2026, 7:52 AM MT to Monday, December 7, 2026, 7:52 AM MT (including the weekend), plus items from November 30 to December 3 that earlier briefings missed",
+  "summary": "A quiet day: two new developments, both announced on December 7 and neither high impact. Cohere released Transcribe 2, an open-weight speech-recognition model in 14 languages with word-level timestamps that can run on an organization's own servers. ElevenLabs added Audio Effects, which places generated voices in settings such as a phone call, a busy street or a large room at generation time, and updated its Flows canvas with a voice design node for consistent character voices.",
+  "coverageWindow": "Monday, December 7, 2026, 7:52 AM MT to Tuesday, December 8, 2026, 7:52 AM MT",
   "highlights": [
-    "YouTube's voice likeness detection: automatic scanning for AI imitations of opted-in artists' singing voices, with the artist deciding on removal.",
-    "Microsoft MAI-Transcribe-2.5 (catch-up): 65 languages, keyword lists of up to 10,000 terms, better word timestamps, $0.10 per audio hour, in public preview.",
-    "Boson AI Higgs TTS 3.1 (catch-up): text-to-speech in 197 languages with voice cloning and a pronunciation dictionary; 110 languages benchmarked."
+    "Cohere Transcribe 2: open-weight (Apache 2.0) speech recognition in 14 languages, with word-level timestamps, automatic language detection and verbatim or clean transcripts.",
+    "ElevenLabs Audio Effects: phone, radio, room, distance and background-noise settings applied when the voice is generated, in Text to Speech, Agents, Flows and the API."
   ],
   "teamRecommendations": [
-    "Keep written consent records for every cloned voice used in published content; platforms are starting to detect voice imitations automatically.",
-    "Consider a small test of MAI-Transcribe-2.5 with your full terminology list loaded as keywords, comparing proper-noun accuracy and timestamps against your current transcription tool.",
-    "If you need narration in languages your current text-to-speech vendor lacks, Higgs TTS 3.1 may be worth a small native-reviewed test; do not rely on its unbenchmarked languages without review."
+    "If confidential pre-release audio cannot be sent to a cloud transcription service, Cohere Transcribe 2 is worth a small in-house test in the languages it covers, checking timestamps and proper nouns against your current tool.",
+    "Audio Effects needs no action now; try it only on a short clip whose original was recorded on a phone or in a noisy setting, and have a mixer judge whether it sounds natural."
   ],
   "watchItems": [
+    "Cohere Transcribe 2: pay-as-you-go pricing on OpenRouter, listed as coming soon.",
+    "ElevenLabs: whether Audio Effects reaches its dubbing tools.",
     "YouTube: whether voice likeness detection extends from singing to speaking voices or to non-music creators.",
     "Microsoft MAI-Transcribe-2.5: general availability date and regional availability.",
     "Boson AI: whether Higgs TTS 3.1 weights are released, and independent quality results for its lower-resource languages.",
-    "UK government digital-replicas consultation, promised before the end of 2026.",
+    "UK government digital-replicas consultation, promised before the end of 2026; not yet opened.",
     "Kakao Kanana-o omni model, planned for open release by year-end.",
     "Meta: how its labeling rule treats real footage with a synthetic or cloned voice track.",
     "Salesforce SOV-Omni: multilingual and full-duplex versions promised without dates.",
     "ElevenLabs Cretan dataset: release date and license.",
     "Amazon Transcribe Turbo availability in more AWS regions, planned for later in December.",
-    "German voice actor Matti Klemm's lawsuit against Netflix, which his backers say will be filed by the end of 2026.",
+    "German voice actor Matti Klemm's lawsuit against Netflix, which his backers say will be filed by the end of 2026; no filing reported yet.",
     "Terms of ElevenLabs' reported funding round (Bloomberg reported early talks at about $33 billion in November)."
   ],
   "excludedItems": [
-    "Previously reported, no material new information: Google Gemini 4 Live and Live Translate (repeated in weekly roundups), Salesforce SOV-Omni-1-Mini, Gradium's new TTS model, Fish Audio S3 Pro and Transcribe 2, the EU AI Act Article 50 marking deadline of Dec 2, and Netflix's German dubbing dispute (new feature coverage Dec 7, no new development).",
-    "Voice-agent infrastructure rather than localization: Deepgram and AssemblyAI models on Amazon SageMaker (Nov 30–Dec 1), Telnyx's Middle East agent platform (Dec 4), HuskyVoice's renamed Live Translator for phone calls (Dec 7), healthcare call-agent deployments.",
-    "Not voice-specific or not relevant to localization: Tacit silent-speech headphones, Tencent Chatterfly dictation app, Tether's on-device transcription model, the FonBench Fongbe speech recognition leaderboard.",
-    "Minor or not new: ElevenLabs Spain ENS High security certification (Dec 4, a compliance credential with no product change); ElevenLabs changelog patches; ElevenLabs Netherlands coverage (office opened Oct 1); AI dubbing and captioning roundups and comparison pages.",
-    "No new announcements found in the window from: OpenAI (voice), Amazon (voice), NVIDIA, Meta, Apple, Adobe, DeepL, Phrase, CaptionHub, Centific, Ollang, DeepDub, Dubformer, HeyGen, Rask AI, Respeecher, Papercup, Speechmatics or 3Play Media."
+    "Previously reported or not new: Microsoft MAI Realtime 1 (announced Nov 17 and already reported; only new ranking coverage), Gradium (excluded Monday; only new explainer coverage), voice-rights recap articles including the Netflix Germany dubbing dispute (no new filing or ruling).",
+    "Not voice-specific or not relevant to localization: Alibaba's HappyWan video generator with dialogue (Dec 7), HeyGen's Fast Company recognition (Dec 7).",
+    "Searches found no new voice announcements in the window from OpenAI, Google, Amazon, Meta, NVIDIA, Microsoft or HeyGen (products), and nothing new from the dubbing vendors covered in general dubbing searches. Apple, Adobe, Speechmatics, Respeecher, Papercup, 3Play Media, Deepdub, Centific and Ollang were not searched individually in this run, and no academic paper search was run."
   ],
   "upcomingDeadlines": [
-    {
-      "date": "2026-12-08",
-      "event": "Nothing Ear (note) launches with ElevenLabs Scribe transcription"
-    },
     {
       "date": "2026-12-09",
       "event": "Maxton Hall season 3 releases with AI lip sync"
@@ -87,48 +81,35 @@
       "event": "ElevenLabs eleven_text_to_sound_v2 removed"
     }
   ],
-  "researchCheckpoint": "2026-12-07T07:52:35-07:00",
+  "researchCheckpoint": "2026-12-08T07:52:54-07:00",
   "articles": [
     {
-      "title": "YouTube starts detecting AI imitations of artists' singing voices and drops fully AI tracks from subscription payouts",
-      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-      "source": "YouTube Official Blog",
-      "publishedAt": "2026-12-04",
-      "company": "YouTube (Google)",
+      "title": "Cohere releases Transcribe 2: open-weight speech recognition in 14 languages with word-level timestamps",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "Cohere blog",
+      "publishedAt": "2026-12-07",
+      "company": "Cohere",
       "impact": "MEDIUM",
-      "summary": "On December 4, YouTube began rolling out a voice version of its likeness detection tool to music artists and their representatives. It automatically scans YouTube for AI-generated content that imitates a participating artist's singing voice. When it finds a match, the artist decides whether to request removal or leave the video up. Until now, likeness detection covered only faces. In the same announcement, YouTube said it is excluding fully AI-generated tracks from music subscription payouts and now labels songs when AI plays a significant part in making them. YouTube did not say how it decides a track is 'fully AI', and the voice tool covers only the singing voices of artists who opt in. Why it matters: This is the first large platform tool that automatically finds AI imitations of a specific person's voice, and it shows how voice-rights enforcement is likely to work: opt-in matching, then a removal decision by the rights holder. It covers singing, not speech, so dubbed or narrated video is not directly affected today. If YouTube extends it to speaking voices, AI-dubbed content using a cloned voice without documented consent could be flagged, so teams should keep written consent records for every cloned voice they publish.",
-      "whatHappened": "On December 4, YouTube began rolling out a voice version of its likeness detection tool to music artists and their representatives. It automatically scans YouTube for AI-generated content that imitates a participating artist's singing voice. When it finds a match, the artist decides whether to request removal or leave the video up. Until now, likeness detection covered only faces. In the same announcement, YouTube said it is excluding fully AI-generated tracks from music subscription payouts and now labels songs when AI plays a significant part in making them. YouTube did not say how it decides a track is 'fully AI', and the voice tool covers only the singing voices of artists who opt in.",
-      "whyItMatters": "This is the first large platform tool that automatically finds AI imitations of a specific person's voice, and it shows how voice-rights enforcement is likely to work: opt-in matching, then a removal decision by the rights holder. It covers singing, not speech, so dubbed or narrated video is not directly affected today. If YouTube extends it to speaking voices, AI-dubbed content using a cloned voice without documented consent could be flagged, so teams should keep written consent records for every cloned voice they publish.",
-      "assessment": "Confirmed by YouTube's official blog and reported by Music Business Worldwide and The Hollywood Reporter. YouTube has not disclosed detection accuracy, false-match rates or how fast the rollout will go, and only participating artists can use the tool. Billboard reports that fully AI songs can still earn ad revenue."
+      "summary": "On December 7, Cohere released Transcribe 2 and the smaller Transcribe 2 Nano, open-weight speech-recognition models under the Apache 2.0 license. Both cover 14 languages: English, French, German, Italian, Spanish, Portuguese, Greek, Dutch, Polish, Mandarin Chinese, Japanese, Korean, Vietnamese and Arabic. New features are word-level timestamps without a separate alignment tool, automatic language detection, and a choice of verbatim or cleaned-up transcripts. Cohere says Transcribe 2 makes 30% fewer English errors than its March 2026 model and reports a 4.39% English word error rate on Hugging Face's Open ASR Leaderboard. Cohere also says both new models beat its dedicated Arabic model, which is no longer needed. Weights are on Hugging Face; the models are also offered through a free, rate-limited API and Cohere's Model Vault. Why it matters: Because the weights are open and permissively licensed, transcription can run on an organization's own servers, so unreleased source audio never has to leave its infrastructure. Word-level timestamps and the verbatim or clean modes are what subtitle files and dubbing scripts need. The language list is short, though, so it suits teams whose source content is mostly in those 14 languages rather than broad multilingual intake.",
+      "whatHappened": "On December 7, Cohere released Transcribe 2 and the smaller Transcribe 2 Nano, open-weight speech-recognition models under the Apache 2.0 license. Both cover 14 languages: English, French, German, Italian, Spanish, Portuguese, Greek, Dutch, Polish, Mandarin Chinese, Japanese, Korean, Vietnamese and Arabic. New features are word-level timestamps without a separate alignment tool, automatic language detection, and a choice of verbatim or cleaned-up transcripts. Cohere says Transcribe 2 makes 30% fewer English errors than its March 2026 model and reports a 4.39% English word error rate on Hugging Face's Open ASR Leaderboard. Cohere also says both new models beat its dedicated Arabic model, which is no longer needed. Weights are on Hugging Face; the models are also offered through a free, rate-limited API and Cohere's Model Vault.",
+      "whyItMatters": "Because the weights are open and permissively licensed, transcription can run on an organization's own servers, so unreleased source audio never has to leave its infrastructure. Word-level timestamps and the verbatim or clean modes are what subtitle files and dubbing scripts need. The language list is short, though, so it suits teams whose source content is mostly in those 14 languages rather than broad multilingual intake.",
+      "assessment": "The leaderboard is run by Hugging Face, but the comparisons shown were chosen by Cohere, and Cohere's own table puts ElevenLabs Scribe v3 slightly ahead across six European languages (2.45% vs 2.55% average word error rate). The 2B and 450M parameter sizes make self-hosting practical, but quality on accented, noisy or overlapping speech in your own content has not been independently tested. Pay-as-you-go pricing through OpenRouter is listed as coming soon. The exact publication time on December 7 could not be confirmed against Monday's 7:52 AM checkpoint; it was not in Monday's briefing."
     },
     {
-      "title": "Microsoft releases MAI-Transcribe-2.5: 65 languages, 10,000-term keyword lists, $0.10 per audio hour (catch-up)",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "source": "Microsoft AI",
-      "publishedAt": "2026-12-03",
-      "company": "Microsoft",
-      "impact": "MEDIUM",
-      "summary": "Microsoft released MAI-Transcribe-2.5, its newest speech-to-text model, in public preview on December 3. Friday's briefing missed it, so it is included now. It covers 65 languages, up from 60, detects the language automatically and costs $0.10 per hour of audio. Keyword lists can now hold up to 10,000 terms, up from 200. Word-level timestamps and speaker separation are more accurate, and transcripts can be verbatim or cleaned of filler words. Microsoft says it makes 23% fewer word errors than MAI-Transcribe-2, ranks first on the FLEURS benchmark across 64 languages and transcribes an hour of audio in under 6 seconds. It is available through Azure Speech in Microsoft Foundry, OpenRouter and Vercel. Why it matters: Transcription is the first step in most dubbing and subtitling workflows, and errors there carry into translation, timing and voice generation. A 10,000-term keyword list means a full glossary of names, places and specialist terms can be sent with each request, which should reduce hand correction of proper nouns. Better word timestamps and speaker labels help subtitle alignment and assigning lines to voices, and at $0.10 per hour transcribing a large back catalog becomes inexpensive.",
-      "whatHappened": "Microsoft released MAI-Transcribe-2.5, its newest speech-to-text model, in public preview on December 3. Friday's briefing missed it, so it is included now. It covers 65 languages, up from 60, detects the language automatically and costs $0.10 per hour of audio. Keyword lists can now hold up to 10,000 terms, up from 200. Word-level timestamps and speaker separation are more accurate, and transcripts can be verbatim or cleaned of filler words. Microsoft says it makes 23% fewer word errors than MAI-Transcribe-2, ranks first on the FLEURS benchmark across 64 languages and transcribes an hour of audio in under 6 seconds. It is available through Azure Speech in Microsoft Foundry, OpenRouter and Vercel.",
-      "whyItMatters": "Transcription is the first step in most dubbing and subtitling workflows, and errors there carry into translation, timing and voice generation. A 10,000-term keyword list means a full glossary of names, places and specialist terms can be sent with each request, which should reduce hand correction of proper nouns. Better word timestamps and speaker labels help subtitle alignment and assigning lines to voices, and at $0.10 per hour transcribing a large back catalog becomes inexpensive.",
-      "assessment": "Most benchmark results come from Microsoft; Microsoft also cites a 21-language leaderboard run by David AI. Microsoft's own model card shows ElevenLabs Scribe v2 slightly ahead in English (2.75% vs 3.01% word error rate). The model is in public preview, so terms and regional availability may change."
-    },
-    {
-      "title": "Boson AI releases Higgs TTS 3.1: 197 languages, voice cloning and a pronunciation dictionary (catch-up)",
-      "url": "https://www.boson.ai/blog/higgs-tts-3-1",
-      "source": "Boson AI blog",
-      "publishedAt": "2026-12-02",
-      "company": "Boson AI",
-      "impact": "MEDIUM",
-      "summary": "Boson AI released Higgs TTS 3.1, a text-to-speech model built for voice agents, on December 2. Earlier briefings missed it. It speaks 197 languages, and Boson has measured quality in 110 of them. Features include voice cloning from a short clip, inline tags for emotion, pace, pauses and sound effects, a pronunciation dictionary for names and acronyms, and timestamps for each spoken word. Boson reports the highest accuracy of nine systems it tested and first place for naturalness among 36 models on Cekura's benchmark. It is available through Boson's API at about $14–15 per million characters; no open-weight release of 3.1 has been confirmed. Why it matters: Broad language coverage combined with voice cloning and a pronunciation dictionary is what narration and e-learning localization needs, especially in languages major vendors do not offer. The pronunciation dictionary targets one of the most common review problems: mispronounced names and terms. However, quality in 87 of the 197 languages is unmeasured, so any lower-resource language would need native-speaker review before use.",
-      "whatHappened": "Boson AI released Higgs TTS 3.1, a text-to-speech model built for voice agents, on December 2. Earlier briefings missed it. It speaks 197 languages, and Boson has measured quality in 110 of them. Features include voice cloning from a short clip, inline tags for emotion, pace, pauses and sound effects, a pronunciation dictionary for names and acronyms, and timestamps for each spoken word. Boson reports the highest accuracy of nine systems it tested and first place for naturalness among 36 models on Cekura's benchmark. It is available through Boson's API at about $14–15 per million characters; no open-weight release of 3.1 has been confirmed.",
-      "whyItMatters": "Broad language coverage combined with voice cloning and a pronunciation dictionary is what narration and e-learning localization needs, especially in languages major vendors do not offer. The pronunciation dictionary targets one of the most common review problems: mispronounced names and terms. However, quality in 87 of the 197 languages is unmeasured, so any lower-resource language would need native-speaker review before use.",
-      "assessment": "Accuracy figures come from Boson's own tests. The naturalness ranking comes from a third-party benchmark run by Cekura. The material reviewed does not describe consent checks for voice cloning, and the model is designed mainly for live voice agents rather than long-form narration."
+      "title": "ElevenLabs adds Audio Effects to ElevenCreative: phone, room, distance and background noise applied at generation",
+      "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+      "source": "ElevenLabs blog",
+      "publishedAt": "2026-12-07",
+      "company": "ElevenLabs",
+      "impact": "LOW",
+      "summary": "On December 7, ElevenLabs added Audio Effects to ElevenCreative, letting users place a generated voice in an acoustic setting without a separate audio editor. There are five controls: Filter, which simulates channels such as a phone, radio or PA system; Noise, which adds background sound; Space, which sets the size and character of the room; Distance from the microphone; and Panning, which is available only in the API. The effects work in Text to Speech, Agents, Flows and the API through a new audio_effects parameter. In Flows they can also be applied to any audio, not only newly generated speech, so existing clips can be given the same treatment. Why it matters: Clean synthetic lines often sound pasted on when the original scene was a phone call, a crowded street or a large room, and matching that environment is usually a separate mixing task. Applying it at generation could save time on short-form, e-learning and social content where there is no dedicated mixer. For broadcast-quality dubbing, mixers will still want to match the original sound themselves.",
+      "whatHappened": "On December 7, ElevenLabs added Audio Effects to ElevenCreative, letting users place a generated voice in an acoustic setting without a separate audio editor. There are five controls: Filter, which simulates channels such as a phone, radio or PA system; Noise, which adds background sound; Space, which sets the size and character of the room; Distance from the microphone; and Panning, which is available only in the API. The effects work in Text to Speech, Agents, Flows and the API through a new audio_effects parameter. In Flows they can also be applied to any audio, not only newly generated speech, so existing clips can be given the same treatment.",
+      "whyItMatters": "Clean synthetic lines often sound pasted on when the original scene was a phone call, a crowded street or a large room, and matching that environment is usually a separate mixing task. Applying it at generation could save time on short-form, e-learning and social content where there is no dedicated mixer. For broadcast-quality dubbing, mixers will still want to match the original sound themselves.",
+      "assessment": "Confirmed on the ElevenLabs blog; there is no independent evaluation. As described, the effects are settings the user chooses; the blog does not describe automatic matching to an original soundtrack. The blog does not say whether pricing changes or whether a clean version of the line is also returned, and it does not mention the dubbing tools."
     }
   ],
   "minorItems": [
-    "Kakao Kanana-2 audio encoders (Dec 4): Kakao open-sourced two speech encoders (about 600 million and 120 million parameters) under a license allowing conditional commercial use, reporting 6.52% and 7.69% character error rates on real-time Korean speech recognition, lower than the NVIDIA and Mistral models it compared. They are building blocks for speech understanding, not finished transcription or text-to-speech products. Kakao plans to open-source its Kanana-o omni model by year-end.",
-    "Equity 'personality rights' open letter (Nov 30, catch-up): more than 5,000 members of the UK actors' union, including Judi Dench and Cate Blanchett, asked the UK government to legislate rights over a person's voice, mannerisms, movement and likeness, including a property right performers could license. Euronews reports the government says it will launch a digital-replicas consultation before the end of 2026.",
-    "Egyptian Arabic voice-cloning study (Dec 1, catch-up; seen in a secondary research roundup, not checked against the paper): a Queen's University study found that choosing open voice-cloning models by standard automatic scores picked a model that failed a dialect test most of the time, while a dialect check favored another model. A reminder that dialect accuracy needs native review."
+    "Alibaba Qwen-Audio-3.1-Live (documentation updated Dec 7): a full-duplex real-time voice agent model billed per second of audio (listed at $0.000710 per second in the Singapore region) with a limit of five simultaneous connections. Aimed at conversational agents rather than dubbing or narration.",
+    "ElevenLabs Flows update (Dec 7): ElevenLabs' video editor now runs inside ElevenCreative Flows, and a new Voice Design node creates a voice from a text prompt or a character image and keeps that character's voice the same across every script in the Flow. Relevant mainly to teams building whole videos inside ElevenLabs rather than dubbing existing ones."
   ]
 }
